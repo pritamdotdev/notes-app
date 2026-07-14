@@ -5,7 +5,7 @@ const SelectInput = ({ label, name, value, onChange, options }) => {
         {label}
       </label>
       <select
-        name="priority"
+        name={name}
         className="w-full p-2 border rounded-lg"
         value={value}
         onChange={onChange}
